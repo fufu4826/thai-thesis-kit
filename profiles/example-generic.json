@@ -1,0 +1,206 @@
+{
+ "id": "example-generic",
+ "name": "ตัวอย่างโปรไฟล์ทั่วไป (ไม่ได้อิงคู่มือของมหาวิทยาลัยใด) - ใช้เป็นจุดเริ่มต้นทำโปรไฟล์ใหม่",
+ "source": "ค่าที่พบบ่อยในคู่มือวิทยานิพนธ์ไทย ต้องตรวจกับคู่มือจริงของมหาวิทยาลัยก่อนใช้",
+ "page": {
+  "top": 2160,
+  "left": 2160,
+  "right": 1440,
+  "bottom": 1440,
+  "header": 1080,
+  "footer": 720
+ },
+ "page_numbers": {
+  "front": {
+   "format": "thaiLetters",
+   "position": "header-right"
+  },
+  "body": {
+   "position": "header-right"
+  }
+ },
+ "labels": {
+  "references": "เอกสารอ้างอิง",
+  "bio": "ประวัติผู้วิจัย"
+ },
+ "logo": null,
+ "meta_defaults": {
+  "cover_statement": "วิทยานิพนธ์นี้เป็นส่วนหนึ่งของการศึกษาตามหลักสูตร"
+ },
+ "acknowledgement_signature": "{author_th}",
+ "covers": [
+  [
+   {
+    "y": 200,
+    "lines": [
+     {
+      "text": "{title_th[]}",
+      "size": 20,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 430,
+    "lines": [
+     {
+      "text": "{author_th}",
+      "size": 18,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 640,
+    "lines": [
+     {
+      "text": "{cover_statement}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "{degree_line}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "{faculty_th}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "{university_th}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "พ.ศ. {year_be}",
+      "size": 18,
+      "bold": true
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "y": 200,
+    "lines": [
+     {
+      "text": "{title_en[]|upper}",
+      "size": 20,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 430,
+    "lines": [
+     {
+      "text": "{author_en|upper}",
+      "size": 18,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 640,
+    "lines": [
+     {
+      "text": "A THESIS SUBMITTED IN PARTIAL FULFILLMENT OF THE REQUIREMENTS",
+      "size": 16,
+      "bold": true
+     },
+     {
+      "text": "FOR THE DEGREE OF {degree_en|upper}",
+      "size": 16,
+      "bold": true
+     },
+     {
+      "text": "{university_en|upper}",
+      "size": 16,
+      "bold": true
+     },
+     {
+      "text": "{year_ce}",
+      "size": 16,
+      "bold": true
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "y": 180,
+    "lines": [
+     {
+      "text": "ใบรับรองวิทยานิพนธ์",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "text": "{university_th}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "{title_th_joined}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "ผู้วิจัย {author_prefix_th}{author_th}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "ได้รับอนุมัติให้นับเป็นส่วนหนึ่งของการศึกษาตามหลักสูตร{degree_th} สาขาวิชา{program_th}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "________________________ อาจารย์ที่ปรึกษา",
+      "size": 16,
+      "bold": false,
+      "left": 2880
+     },
+     {
+      "text": "({advisor})",
+      "size": 16,
+      "bold": false,
+      "left": 2880
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "วันที่ {exam_date_th}",
+      "size": 16,
+      "bold": false,
+      "left": 2880
+     }
+    ]
+   }
+  ]
+ ]
+}

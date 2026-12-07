@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "profile": "snru-computer",
+  "title_th": [
+   "ระบบจองห้องประชุมออนไลน์",
+   "สำหรับสำนักงานตัวอย่าง"
+  ],
+  "title_en": [
+   "An Online Meeting Room Booking System",
+   "for a Sample Office"
+  ],
+  "title_en_upper": [
+   "AN ONLINE MEETING ROOM BOOKING SYSTEM",
+   "FOR A SAMPLE OFFICE"
+  ],
+  "author_prefix_th": "นาย",
+  "author_th": "สมชาย ใจดี",
+  "author_en": "Somchai Jaidee",
+  "student_id": "64XXXXXXXXX",
+  "degree_th": "วิทยาศาสตรบัณฑิต",
+  "degree_en": "Bachelor of Science",
+  "program_th": "วิทยาการคอมพิวเตอร์",
+  "program_en": "Computer Science",
+  "university_th": "มหาวิทยาลัยตัวอย่าง",
+  "faculty_th": "คณะวิทยาศาสตร์และเทคโนโลยี",
+  "university_en": "Sample University",
+  "year_be": "2569",
+  "year_ce": "2026",
+  "exam_date_th": "1 เดือน มีนาคม พ.ศ. 2569",
+  "advisor": "อาจารย์ ดร.สมหญิง ตัวอย่าง",
+  "chair": "ผู้ช่วยศาสตราจารย์ ดร.สมศักดิ์ ตัวอย่าง"
+ },
+ "chapters": [
+  {
+   "number": 1,
+   "title": "บทนำ",
+   "blocks": [
+    {
+     "type": "h2",
+     "text": "1.1 หลักการและเหตุผล"
+    },
+    {
+     "type": "p",
+     "text": "ไฟล์นี้เป็นตัวอย่างข้อมูลสมมติสำหรับทดลองสร้างเล่มขั้นที่ 1 (เค้าโครง) ชื่อบุคคลและหน่วยงานทั้งหมดเป็นชื่อสมมติ"
+    },
+    {
+     "type": "h2",
+     "text": "1.2 วัตถุประสงค์"
+    },
+    {
+     "type": "h3",
+     "text": "1.2.1 เพื่อพัฒนาระบบจองห้องประชุมออนไลน์"
+    },
+    {
+     "type": "h3",
+     "text": "1.2.2 เพื่อประเมินความพึงพอใจของผู้ใช้งานระบบ"
+    },
+    {
+     "type": "h2",
+     "text": "1.3 ขอบเขตของโครงงาน"
+    },
+    {
+     "type": "list",
+     "items": [
+      "ผู้ใช้สามารถดูตารางห้องว่างและจองห้องได้",
+      "ผู้ดูแลสามารถอนุมัติหรือยกเลิกการจองได้"
+     ]
+    }
+   ]
+  }
+ ]
+}

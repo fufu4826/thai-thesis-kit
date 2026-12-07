@@ -1,0 +1,309 @@
+{
+ "id": "snru-computer",
+ "name": "มหาวิทยาลัยราชภัฏสกลนคร - โครงงานคอมพิวเตอร์ (คณะวิทยาศาสตร์และเทคโนโลยี)",
+ "source": "คู่มือการจัดทำโครงงานคอมพิวเตอร์ SNRU และเล่มที่ผ่านการอนุมัติจริง",
+ "logo": "snru_logo.png",
+ "logo_width_cm": 2.36,
+ "meta_defaults": {
+  "cover_statement": "โครงงานคอมพิวเตอร์นี้เป็นส่วนหนึ่งของการศึกษาตามหลักสูตร",
+  "project_type_th": "โครงงานคอมพิวเตอร์",
+  "project_type_en": "A COMPUTER PROJECT",
+  "advisor_label": "อาจารย์ที่ปรึกษา",
+  "degree_en_line": "BACHELOR OF SCIENCE IN {program_en|upper}"
+ },
+ "covers": [
+  [
+   {
+    "y": 214.5,
+    "lines": [
+     {
+      "text": "{title_th[]}",
+      "size": 22,
+      "bold": true
+     },
+     {
+      "text": "{title_en[]}",
+      "size": 22,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 463.4,
+    "lines": [
+     {
+      "text": "{author_th}",
+      "size": 20,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 646.8,
+    "lines": [
+     {
+      "text": "{cover_statement}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "{degree_line}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "{university_th}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "พ.ศ. {year_be}",
+      "size": 18,
+      "bold": true
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "y": 214.5,
+    "lines": [
+     {
+      "text": "{title_th[]}",
+      "size": 22,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 463.4,
+    "lines": [
+     {
+      "text": "{author_th}",
+      "size": 20,
+      "bold": true
+     },
+     {
+      "text": "{student_id}",
+      "size": 20,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 673.1,
+    "lines": [
+     {
+      "text": "{cover_statement}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "{degree_line}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "{university_th}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "พ.ศ. {year_be}",
+      "size": 18,
+      "bold": true
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "y": 214.5,
+    "lines": [
+     {
+      "text": "{title_en_upper[]|upper}",
+      "size": 22,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 432.0,
+    "lines": [
+     {
+      "text": "{author_en|upper}",
+      "size": 20,
+      "bold": true
+     }
+    ]
+   },
+   {
+    "y": 586.6,
+    "lines": [
+     {
+      "text": "{project_type_en}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "SUBMITTED IN PARTIAL FULFILLMENT OF",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "THE REQUIREMENTS FOR THE DEGREE OF",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "{degree_en_line}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "blank": true,
+      "size": 18
+     },
+     {
+      "text": "{university_en|upper}",
+      "size": 18,
+      "bold": true
+     },
+     {
+      "text": "{year_ce}",
+      "size": 18,
+      "bold": true
+     }
+    ]
+   }
+  ],
+  [
+   {
+    "y": 214.6,
+    "lines": [
+     {
+      "text": "{university_th}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "text": "{faculty_th}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "{project_type_th}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "text": "{author_prefix_th}{author_th}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "เรื่อง",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "{title_th[]}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "ได้รับการตรวจสอบและอนุมัติ ให้เป็นส่วนหนึ่งของการศึกษาตามหลักสูตร",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "text": "{degree_line}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "text": "เมื่อ วันที่ {exam_date_th}",
+      "size": 16,
+      "bold": false
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "{advisor_label}",
+      "size": 16,
+      "bold": false,
+      "align": "left"
+     },
+     {
+      "text": "________________________",
+      "size": 16,
+      "bold": false,
+      "left": 4320
+     },
+     {
+      "text": "({advisor})",
+      "size": 16,
+      "bold": false,
+      "left": 4320
+     },
+     {
+      "blank": true,
+      "size": 16
+     },
+     {
+      "text": "ประธานหลักสูตร{program_th}",
+      "size": 16,
+      "bold": false,
+      "align": "left"
+     },
+     {
+      "text": "________________________",
+      "size": 16,
+      "bold": false,
+      "left": 4320
+     },
+     {
+      "text": "({chair})",
+      "size": 16,
+      "bold": false,
+      "left": 4320
+     }
+    ]
+   }
+  ]
+ ]
+}
